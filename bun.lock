@@ -9,7 +9,7 @@
         "@iconify-json/mdi": "^1.2.3",
         "@iconify-json/raphael": "^1.2.1",
         "@iconify-json/simple-icons": "^1.2.103",
-        "@iconify-json/tabler": "^1.2.46",
+        "@iconify-json/tabler": "^1.2.47",
         "@iconify/tailwind4": "^1.2.3",
         "@tailwindcss/vite": "^4.3.5",
         "tailwindcss": "^4.3.5",
@@ -37,7 +37,7 @@
 
     "@iconify-json/simple-icons": ["@iconify-json/simple-icons@1.2.103", "", { "dependencies": { "@iconify/types": "*" } }, "sha512-FMn+aVTsqQdYOwf5reCXXtfWapb+4ijI6WrU8ej1spWXWfA+d41TBXcKagHFwiHZyqt7kP7F04AiG1dYj2R06w=="],
 
-    "@iconify-json/tabler": ["@iconify-json/tabler@1.2.46", "", { "dependencies": { "@iconify/types": "*" } }, "sha512-iyEZEUhHV4x1ZbNzzjk3i6Z+MH5h5nXipqKaH7+bUlnoQwzn7fNjWRSqwWtwQ4PYN6WM+N/fLQC/48TRto26qQ=="],
+    "@iconify-json/tabler": ["@iconify-json/tabler@1.2.47", "", { "dependencies": { "@iconify/types": "*" } }, "sha512-WwdoigbGoDtA6BBSSprYMVOMZIBqAGfDAqc64d2Vzl6iln/F6Rvcto6gQJ8K5pjEiSDlRnwYIUcDSa9+c2SXNw=="],
 
     "@iconify/tailwind4": ["@iconify/tailwind4@1.2.3", "", { "dependencies": { "@iconify/tools": "^5.0.5", "@iconify/types": "^2.0.0", "@iconify/utils": "^3.1.0" }, "peerDependencies": { "tailwindcss": ">= 4.0.0" } }, "sha512-z8SKiMHRASJKF/IY//87MF88lcB7ulxh8vlhQXXLWsBkNtOh6ese9R41MyGpQeqXdRvQVt+/fX2glQtHFjQ+MA=="],
 
