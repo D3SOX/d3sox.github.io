@@ -112,15 +112,16 @@ body {
   @apply mb-3 mx-auto rounded-lg w-sm aspect-video object-cover;
 }
 
-.project-icon {
-  @apply size-6;
+.project-card-small {
+  @apply w-60 lg:w-60 px-4 py-3 text-sm;
 }
 
-.badge {
-  @apply inline-block ml-1 px-2 py-0.5 rounded-full text-xs align-middle;
-  color: var(--color-red);
-  border: 1px solid color-mix(in srgb, var(--color-red) 50%, transparent);
-  background-color: color-mix(in srgb, var(--color-red) 10%, transparent);
+.project-card-small picture img {
+  @apply w-full mb-2;
+}
+
+.project-icon {
+  @apply size-6;
 }
 
 .projects-subtitle {
@@ -128,8 +129,12 @@ body {
   @apply text-xl text-center mt-4 mb-4;
 }
 
+.projects-subtitle-unmaintained {
+  color: var(--color-red);
+}
+
 .small-projects {
-  @apply grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3;
+  @apply grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3;
 }
 
 .small-project {
