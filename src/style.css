@@ -126,7 +126,7 @@ body {
 
 .projects-subtitle {
   color: var(--color-yellow);
-  @apply text-xl text-center mt-4 mb-4;
+  @apply text-xl text-center mt-2 mb-5;
 }
 
 .projects-subtitle-unmaintained {
@@ -134,7 +134,7 @@ body {
 }
 
 .small-projects {
-  @apply grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3;
+  @apply grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 mb-3;
 }
 
 .small-project {
@@ -152,7 +152,7 @@ body {
 }
 
 .projects-footer {
-  @apply w-full text-center mt-4;
+  @apply w-full text-center mt-2;
 }
 
 .project-more {
