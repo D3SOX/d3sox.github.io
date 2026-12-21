@@ -138,7 +138,7 @@ body {
 }
 
 .small-project {
-  @apply flex flex-col items-center gap-2 p-3 rounded-lg text-sm text-center break-words;
+  @apply flex flex-col items-center justify-center gap-2 p-3 rounded-lg text-sm text-center break-words;
 }
 
 .small-project-description {
